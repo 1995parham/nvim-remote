@@ -15,9 +15,10 @@ jobs:
         with:
           enable-cache: true
           activate-environment: true
-      - uses: MunifTanjim/setup-neovim-action@v1
+      - uses: rhysd/action-setup-vim@v1
         with:
-          tag: nightly
+          neovim: true
+          version: nightly
       - run: nvim --version
       - name: Install dependencies
         run: just install
